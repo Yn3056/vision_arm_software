@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://project.local/schemas/vision_target.schema.json",
+  "title": "VisionTarget v1 (50 mm cube, 700x500x400 mm venue task)",
+  "description": "One JSON Lines record emitted by the vision side and consumed by the controller mock. Extra fields are forbidden. Semantics such as class configuration, workspace bounds, calibration id and freshness are checked by the controller.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "frame_id",
+    "target_id",
+    "class_id",
+    "valid",
+    "x_mm",
+    "y_mm",
+    "yaw_deg",
+    "stamp_ms",
+    "calib_id"
+  ],
+  "properties": {
+    "frame_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "原图编号，用于回放和日志关联。"
+    },
+    "target_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "本轮目标编号；(frame_id, target_id) 唯一标识一个目标。"
+    },
+    "class_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "颜色类别，映射到固定料盒。本任务取 yellow、green、blue；必须在配置中存在。"
+    },
+    "valid": {
+      "type": "boolean",
+      "description": "只有 true 且通过全部语义检查的目标才能触发动作。"
+    },
+    "x_mm": {
+      "type": "number",
+      "description": "底座坐标系的 X 中心坐标，单位 mm；+X 为正前方。"
+    },
+    "y_mm": {
+      "type": "number",
+      "description": "底座坐标系的 Y 中心坐标，单位 mm；面向前方时 +Y 为左。"
+    },
+    "yaw_deg": {
+      "type": "number",
+      "minimum": 0,
+      "exclusiveMaximum": 90,
+      "description": "第一版方形积木的夹爪闭合轴方向，相对 +X、从上看逆时针为正；相差 90° 等价，范围 [0, 90)。"
+    },
+    "stamp_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "同一台电脑单调时钟的毫秒值；跨重启不可比较，离线回放需显式声明。"
+    },
+    "calib_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "坐标所依据的标定版本；必须与控制器当前版本一致。"
+    }
+  }
+}

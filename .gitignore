@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+outputs/_preview/
+outputs/replay/
+outputs/sample_preview/
+# Local/private captures and hardware reports may contain camera images; keep them out of Git.
+outputs/captures/
+outputs/samples/
+outputs/camera_eval/
+.idea/
+.vscode/

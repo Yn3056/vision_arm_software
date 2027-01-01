@@ -1,0 +1,117 @@
+{
+  "mode": "nominal_mock",
+  "mock_only": true,
+  "frame_id": 1,
+  "stamp_ms": 21433000,
+  "calibration_id": "SIM-NOMINAL-50MM",
+  "note": "Nominal offline mapping; not a real camera calibration.",
+  "targets": [
+    {
+      "frame_id": 1,
+      "target_id": 1,
+      "class_id": "yellow",
+      "valid": true,
+      "x_mm": -150.008,
+      "y_mm": -169.996,
+      "yaw_deg": 18.435,
+      "stamp_ms": 21433000,
+      "calib_id": "SIM-NOMINAL-50MM"
+    },
+    {
+      "frame_id": 1,
+      "target_id": 2,
+      "class_id": "green",
+      "valid": true,
+      "x_mm": 44.956,
+      "y_mm": 154.95,
+      "yaw_deg": 35.538,
+      "stamp_ms": 21433000,
+      "calib_id": "SIM-NOMINAL-50MM"
+    },
+    {
+      "frame_id": 1,
+      "target_id": 3,
+      "class_id": "blue",
+      "valid": true,
+      "x_mm": -80.065,
+      "y_mm": 19.955,
+      "yaw_deg": 61.39,
+      "stamp_ms": 21433000,
+      "calib_id": "SIM-NOMINAL-50MM"
+    }
+  ],
+  "detections": [
+    {
+      "target_id": 1,
+      "class_id": "yellow",
+      "bin_id": "yellow",
+      "center_px": [
+        843.995,
+        620.009
+      ],
+      "center_mm": [
+        -150.008,
+        -169.996
+      ],
+      "yaw_deg": 18.435,
+      "area_px": 3831.0,
+      "size_px": [
+        62.613,
+        62.613
+      ],
+      "side_px": 62.613,
+      "squareness": 1.0,
+      "solidity": 0.9819,
+      "fill_ratio": 0.9772,
+      "confidence": 0.9863
+    },
+    {
+      "target_id": 2,
+      "class_id": "green",
+      "bin_id": "green",
+      "center_px": [
+        454.06,
+        386.052
+      ],
+      "center_mm": [
+        44.956,
+        154.95
+      ],
+      "yaw_deg": 35.538,
+      "area_px": 3735.5,
+      "size_px": [
+        61.844,
+        61.96
+      ],
+      "side_px": 61.902,
+      "squareness": 0.9981,
+      "solidity": 0.9806,
+      "fill_ratio": 0.9749,
+      "confidence": 0.9845
+    },
+    {
+      "target_id": 3,
+      "class_id": "blue",
+      "bin_id": "blue",
+      "center_px": [
+        616.054,
+        536.077
+      ],
+      "center_mm": [
+        -80.065,
+        19.955
+      ],
+      "yaw_deg": 61.39,
+      "area_px": 3775.0,
+      "size_px": [
+        62.331,
+        62.331
+      ],
+      "side_px": 62.331,
+      "squareness": 1.0,
+      "solidity": 0.9782,
+      "fill_ratio": 0.9717,
+      "confidence": 0.9832
+    }
+  ]
+}

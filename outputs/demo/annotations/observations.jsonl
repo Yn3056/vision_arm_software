@@ -1,0 +1,3 @@
+{"frame_id":1,"target_id":1,"class_id":"yellow","valid":true,"x_mm":-150.008,"y_mm":-169.996,"yaw_deg":18.435,"stamp_ms":21433000,"calib_id":"SIM-NOMINAL-50MM"}
+{"frame_id":1,"target_id":2,"class_id":"green","valid":true,"x_mm":44.956,"y_mm":154.95,"yaw_deg":35.538,"stamp_ms":21433000,"calib_id":"SIM-NOMINAL-50MM"}
+{"frame_id":1,"target_id":3,"class_id":"blue","valid":true,"x_mm":-80.065,"y_mm":19.955,"yaw_deg":61.39,"stamp_ms":21433000,"calib_id":"SIM-NOMINAL-50MM"}

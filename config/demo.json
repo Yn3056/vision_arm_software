@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.2",
+  "field": {
+    "x_span_mm": 700.0,
+    "y_span_mm": 500.0,
+    "max_height_mm": 400.0
+  },
+  "calibration": {
+    "id": "SIM-NOMINAL-50MM",
+    "width_px": 1280,
+    "height_px": 880,
+    "origin_px": [640.0, 440.0],
+    "pixels_per_mm": 1.2,
+    "x_axis_px": [0.0, -1.0],
+    "y_axis_px": [-1.0, 0.0],
+    "note": "仅供 700×500×400 mm 场地、50 mm 三色方块的离线联调名义俯视映射，不是相机标定结果。"
+  },
+  "workspace": {
+    "x_min_mm": -350.0,
+    "x_max_mm": 350.0,
+    "y_min_mm": -250.0,
+    "y_max_mm": 250.0
+  },
+  "detector": {
+    "blur_kernel": 3,
+    "morph_kernel": 3,
+    "min_area_px": 200.0,
+    "max_area_px": 160000.0,
+    "min_side_px": 10.0,
+    "max_side_px": 400.0,
+    "min_squareness": 0.60,
+    "min_solidity": 0.80,
+    "min_fill_ratio": 0.55
+  },
+  "colors": [
+    {
+      "class_id": "yellow",
+      "bin_id": "yellow",
+      "bgr": [35, 215, 245],
+      "hsv_ranges": [
+        [[16, 80, 70], [38, 255, 255]]
+      ]
+    },
+    {
+      "class_id": "green",
+      "bin_id": "green",
+      "bgr": [62, 198, 72],
+      "hsv_ranges": [
+        [[42, 80, 50], [90, 255, 255]]
+      ]
+    },
+    {
+      "class_id": "blue",
+      "bin_id": "blue",
+      "bgr": [225, 102, 42],
+      "hsv_ranges": [
+        [[95, 90, 50], [132, 255, 255]]
+      ]
+    }
+  ],
+  "bins": [
+    {
+      "bin_id": "yellow",
+      "center_mm": [250.0, -160.0],
+      "size_mm": [110.0, 140.0]
+    },
+    {
+      "bin_id": "green",
+      "center_mm": [250.0, 0.0],
+      "size_mm": [110.0, 140.0]
+    },
+    {
+      "bin_id": "blue",
+      "center_mm": [250.0, 160.0],
+      "size_mm": [110.0, 140.0]
+    }
+  ],
+  "motion": {
+    "observation_pose_mm": [-300.0, 0.0, 330.0],
+    "travel_z_mm": 280.0,
+    "grasp_z_mm": 25.0,
+    "release_z_mm": 70.0,
+    "speed_mm_s": 180.0,
+    "gripper_ms": 300,
+    "note": "仅供离线演示的状态机假位姿/Z 值；相机名义高度见 field.max_height_mm，均不能作为实机抓取或释放高度。"
+  },
+  "synthetic": {
+    "blocks": [
+      {"class_id": "yellow", "x_mm": -150.0, "y_mm": -170.0, "yaw_deg": 18.0, "side_mm": 50.0},
+      {"class_id": "green", "x_mm": 45.0, "y_mm": 155.0, "yaw_deg": 36.0, "side_mm": 50.0},
+      {"class_id": "blue", "x_mm": -80.0, "y_mm": 20.0, "yaw_deg": 62.0, "side_mm": 50.0}
+    ]
+  },
+  "cube": {
+    "side_mm": 50.0
+  },
+  "camera_eval": {
+    "requested_width": 1920,
+    "requested_height": 1080,
+    "requested_fps": 30.0,
+    "sample_seconds": 5.0,
+    "warmup_frames": 12,
+    "min_fps": 15.0,
+    "min_cube_side_px": 20.0,
+    "max_center_jitter_px": 1.5,
+    "max_orientation_jitter_deg": 8.0,
+    "min_presence_ratio": 0.80,
+    "max_latency_p95_ms": 50.0,
+    "min_brightness": 50.0,
+    "max_overexposed_fraction": 0.05,
+    "max_underexposed_fraction": 0.20,
+    "min_sharpness": 20.0
+  }
+}
